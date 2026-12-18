@@ -1,0 +1,4 @@
+customer_name,loan_amount,interest_rate,tenure_months,emi_amount,emi_start_date,emis_paid
+Aarav Sharma,"500,000",10.5,36,16250,2025-03-05,18
+Priya Singh,250000,9.0,24,11420,2025-08-10,10
+Rohan Verma,1200000,11.2,60,26350,2024-12-01,24
